@@ -1,0 +1,11 @@
+{
+  "name": "task-context",
+  "version": "0.1.0",
+  "description": "Локальная память задач для Codex. Поиск, сохранение, сверка с Git и передача работы между чатами.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Task Context",
+    "shortDescription": "Продолжайте задачи с сохранённого шага",
+    "category": "Productivity"
+  }
+}

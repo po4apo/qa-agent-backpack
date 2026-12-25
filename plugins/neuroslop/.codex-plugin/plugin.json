@@ -1,0 +1,11 @@
+{
+  "name": "neuroslop",
+  "version": "0.1.0",
+  "description": "Редактура текста с сохранением фактов, оговорок и авторского голоса",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Neuroslop",
+    "shortDescription": "Редактура текста с сохранением фактов, оговорок и авторского голоса",
+    "category": "Productivity"
+  }
+}
