@@ -1,0 +1,44 @@
+{
+  "name": "qa-agent-backpack",
+  "interface": {
+    "displayName": "QA Agent Backpack"
+  },
+  "plugins": [
+    {
+      "name": "task-context",
+      "source": {
+        "source": "local",
+        "path": "./plugins/task-context"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "retro",
+      "source": {
+        "source": "local",
+        "path": "./plugins/retro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "neuroslop",
+      "source": {
+        "source": "local",
+        "path": "./plugins/neuroslop"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

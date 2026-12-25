@@ -1,0 +1,11 @@
+{
+  "name": "retro",
+  "version": "0.1.0",
+  "description": "Разбор завершённых сессий Codex и повторяющихся ошибок агента",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Retro",
+    "shortDescription": "Разбор завершённых сессий Codex и повторяющихся ошибок агента",
+    "category": "Productivity"
+  }
+}
